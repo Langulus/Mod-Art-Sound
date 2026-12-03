@@ -19,7 +19,7 @@ fetch_external_module(vorbis
    GIT_REPOSITORY https://github.com/xiph/vorbis.git
    GIT_TAG 0657aee69dec8508a0011f47f3b69d7538e9d262) # v1.3.7
 
-add_langulus_mod(LangulusModArtSound source/Sound.cpp source/Decoder.cpp)
+add_langulus_mod(LangulusModArtSound source/SoundLibrary.cpp source/Sound.cpp source/Decoder.cpp)
 target_include_directories(LangulusModArtSound SYSTEM PRIVATE "${dr_libs_SOURCE_DIR}")
 target_link_libraries(LangulusModArtSound PRIVATE vorbisfile)
 

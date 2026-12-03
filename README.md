@@ -7,6 +7,11 @@ content and exposes mono or stereo interleaved signed 16-bit PCM. WAV uses
 dr_wav; Ogg Vorbis uses Xiph's libvorbisfile with seekable memory callbacks.
 Chained Vorbis streams must keep the same sample rate and channel count.
 
+Flow scenes can declare ``Thing(name(`bell`), Sound(`bell.ogg`))`` using
+the reflected `Sound` interface, just as an image scene declares `Image`.
+Decoding and caching belong to the asset library; the sound does not play
+until an audio consumer uses it.
+
 ```cpp
 #include <Langulus/CppAPI/Sound.hpp>
 
